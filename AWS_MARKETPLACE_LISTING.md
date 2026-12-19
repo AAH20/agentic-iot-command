@@ -104,7 +104,9 @@ Agentic IoT Command is a governed command center for infrastructure operations: 
 ## 7. Listing Assets Required
 
 - **Product name:** Agentic IoT Command
-- **Logo:** 120×120 and 300×300 PNG (to produce — not in repo)
+- **Logo:** `docs/listing-assets/logo-mark-{120,300,600}.png` (1:1, white background — prepared)
+- **Listing images (780×439 PNG):** `docs/listing-assets/01..05-*.png` (5 prepared)
+- **Ready-to-paste copy + pricing dimensions:** `AWS_MARKETPLACE_FIELDS.md`
 - **Screenshots:** 15 exist in `docs/media/` (`command-picture.png`, `energy-facilities.png`, `fleet-inventory.png`, `goals-plans.png`, `approvals.png`, `evidence-audit.png`, `agents-models.png`, `governance-masterkeys.png`, `iam-pam.png`, `sizing-economics.png`, `placement-tradeoffs.png`, `suggested-workloads.png`, `topology-drift.png`, `integrations.png`, `critical-grc.png`) plus `docs/media/overview.gif`
 - **Video demo:** 2–3 minute walkthrough (to record) — local synthetic walkthrough documented in `README.md`
 - **Documentation:** `README.md`, `ARCHITECTURE_HANDOFF.md`, `THREAT_MODEL.md`, `GOVERNANCE.md`, `docs/LOCAL_API.md`, `docs/LOCAL_INTEGRATIONS.md`
@@ -122,7 +124,8 @@ Agentic IoT Command is a governed command center for infrastructure operations: 
 | Hosted SaaS endpoint + fulfillment (ResolveCustomer, GetEntitlements, license lifecycle events) | Not built |
 | Commercial license / EULA | ← written now: `LICENSE-COMMERCIAL.md` |
 | Pricing approval | Figures in §2 are a proposal |
-| Logo + demo video | Not present |
+| Logo | Prepared: `docs/listing-assets/logo-mark-*.png` |
+| Demo video | Not recorded |
 | Local clone sync | Local clone at `25b25ba` is 3 commits behind `origin/main` (`aa02bab`) — pull before any doc work is merged |
 
 **Recommended path:** private offers to design partners first (SaaS delivery with a manual onboarding flow), then a public SaaS listing once a hosted, production-gated deployment exists.
