@@ -122,6 +122,7 @@ Agentic IoT Command is a governed command center for infrastructure operations: 
 | **Production readiness** | README states early-stage source prototype — not production-ready; execution disabled; no worker deployed; provider integrations are design targets. A public listing needs a production statement you can stand behind. |
 | Partner Central product record | Created — `prod-rjgxqy3agu27u` (type Software → SaaS) |
 | Step 2 delivery configuration | Complete — SaaS delivery option, Fulfillment URL `https://a2zsoc.com/api/marketplace/onboard?product=iot` |
+| Step 3 procurement — public offer | **Created & Active** — `offer-s3l47npm7me2q`; contract pricing; 1-month $2,999/$9,999 · 12-month $29,990/$99,990 (`iot_pro`, `iot_enterprise`); SCMP; all countries |
 | Hosted SaaS endpoint + fulfillment (ResolveCustomer, GetEntitlements, license lifecycle events) | Shared a2z-soc route live (ResolveCustomer/GetEntitlements); IoT SaaS app not hosted — private-offer path only |
 | Commercial license / EULA | ← written now: `LICENSE-COMMERCIAL.md` |
 | Pricing approval | Figures in §2 are a proposal |
