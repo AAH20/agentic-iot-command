@@ -120,7 +120,7 @@ Agentic IoT Command is a governed command center for infrastructure operations: 
 | Gap | Status |
 |---|---|
 | **Production readiness** | README states early-stage source prototype — not production-ready; execution disabled; no worker deployed; provider integrations are design targets. A public listing needs a production statement you can stand behind. |
-| Partner Central product record | Not created |
+| Partner Central product record | Created — `prod-rjgxqy3agu27u` (type Software → SaaS) |
 | Hosted SaaS endpoint + fulfillment (ResolveCustomer, GetEntitlements, license lifecycle events) | Not built |
 | Commercial license / EULA | ← written now: `LICENSE-COMMERCIAL.md` |
 | Pricing approval | Figures in §2 are a proposal |
